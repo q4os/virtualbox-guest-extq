@@ -11,7 +11,7 @@
 
 override_dh_install:
 	dh_install
-	mkdir debian/virtualbox-guest-extq
+	mkdir -p debian/virtualbox-guest-extq
 	cp -r filesystem/. debian/virtualbox-guest-extq/
 	dh_modify_debdir
 
