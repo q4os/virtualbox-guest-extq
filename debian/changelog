@@ -2,6 +2,7 @@ virtualbox-guest-extq (1.2-a2) UNRELEASED; urgency=medium
 
   * On a computer that is not a VirtualBox virtual machine the setup says so
     and ends. It offered to continue, with Yes preselected.
+  * The setup accepts Forky (TODO 147)
 
  -- Q4OS Team <q4os@q4os.org>  Wed, 23 Dec 2026 14:42:12 +0100
 
